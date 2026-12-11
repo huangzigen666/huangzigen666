@@ -27,14 +27,14 @@
 <tr>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/debug-learning/"><img src="assets/books/debug-learning.webp" width="150" alt="卡在哪一步"></a><br><a href="https://www.huanghao.ink/books/debug-learning/"><b>卡在哪一步</b></a><br><sub>一套自己能跑的学习方法</sub></td>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/xinjiang-high-school-planning/"><img src="assets/books/planning.webp" width="150" alt="别等出分才开始"></a><br><a href="https://www.huanghao.ink/books/xinjiang-high-school-planning/"><b>别等出分才开始</b></a><br><sub>新疆高中三年升学规划</sub></td>
-<td align="center" width="25%"><a href="https://www.huanghao.ink/books/xinjiang-parent-risk/"><img src="assets/books/parent-risk.webp" width="150" alt="志愿表里的风险"></a><br><a href="https://www.huanghao.ink/books/xinjiang-parent-risk/"><b>志愿表里的风险</b></a><br><sub>志愿提交前的风险识别</sub></td>
+<td align="center" width="25%"><a href="https://www.huanghao.ink/books/xinjiang-parent-risk/"><img src="assets/books/parent-risk.webp" width="150" alt="志愿表里的风险"></a><br><a href="https://www.huanghao.ink/books/xinjiang-parent-risk/"><b>志愿表里的风险</b></a><br><sub>新疆家长志愿风险识别手册</sub></td>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/zhiyuan-biao-luodingqian-2/"><img src="assets/books/zhiyuan.webp" width="150" alt="志愿表落定前"></a><br><a href="https://www.huanghao.ink/books/zhiyuan-biao-luodingqian-2/"><b>志愿表落定前</b></a><br><sub>出分后的大学选择工作书</sub></td>
 </tr>
 <tr>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/family-choices-2/"><img src="assets/books/family-choices.webp" width="150" alt="你总要填一个答案"></a><br><a href="https://www.huanghao.ink/books/family-choices-2/"><b>你总要填一个答案</b></a><br><sub>把家庭的第一反应变成可核对的选择</sub></td>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/education-spending/"><img src="assets/books/education-spending.webp" width="150" alt="给孩子花的钱"></a><br><a href="https://www.huanghao.ink/books/education-spending/"><b>给孩子花的钱</b></a><br><sub>教育投入里的需要、选择与代价</sub></td>
 <td align="center" width="25%"><a href="https://www.huanghao.ink/books/your-own-version/"><img src="assets/books/university.webp" width="150" alt="把大学过成你自己的版本"></a><br><a href="https://www.huanghao.ink/books/your-own-version/"><b>把大学过成你自己的版本</b></a><br><sub>AI 时代的大学成长指南</sub></td>
-<td align="center" width="25%"><a href="https://www.huanghao.ink/books/fde-ai-delivery/"><img src="assets/books/fde.webp" width="150" alt="先到现场"></a><br><a href="https://www.huanghao.ink/books/fde-ai-delivery/"><b>先到现场</b></a><br><sub>从真实问题开始做 AI 交付</sub></td>
+<td align="center" width="25%"><a href="https://www.huanghao.ink/books/fde-ai-delivery/"><img src="assets/books/fde.webp" width="150" alt="先到现场"></a><br><a href="https://www.huanghao.ink/books/fde-ai-delivery/"><b>先到现场</b></a><br><sub>从真实问题开始的 FDE 与 AI 交付入门</sub></td>
 </tr>
 </table>
 
@@ -57,7 +57,7 @@
 - **问分 Skill** — 把错题照片或试卷丢给 AI，按四类错因定位卡点，拆出当天能落地的最小练习。
 - **问路 Skill** — 把分数、位次与家庭偏好丢给 AI，按冲稳保分层跑出家长读得懂的志愿初稿。
 - **龙门 Skill** — 按所处阶段、制度与现实筹码，拆解关键的升学与发展分岔口。
-- **院校生存手册** — 录取后按学校与专业定制的一人一版 A5 数字活页册。
+- **院校生存手册** — 录取后按学校与专业定制的一人一版 A5 实体手册。
 
 [看全部教育作品 →](https://www.huanghao.ink/projects/)
 
