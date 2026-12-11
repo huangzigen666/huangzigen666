@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 216" width="588" height="216">
+  <defs>
+    <linearGradient id="ebg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1016"/>
+      <stop offset="100%" stop-color="#141821"/>
+    </linearGradient>
+    <linearGradient id="erim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E63B2E" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .zh { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="586" height="214" rx="14" fill="url(#ebg)" stroke="url(#erim)" stroke-width="1.2"/>
+  <rect x="26" y="24" width="6" height="14" fill="#E63B2E"/>
+  <text x="40" y="35" fill="#8B93A3" font-size="11" letter-spacing="1.8" class="mono">SYS.04 // PHYSICAL A5 EDITION</text>
+  <text x="26" y="80" fill="#F4F6FA" font-size="26" font-weight="700" class="zh">院校生存手册</text>
+  <text x="26" y="114" fill="#B5BDCB" font-size="14" class="zh">录取后按目标学校与具体专业深度定制的一人一版</text>
+  <text x="26" y="137" fill="#B5BDCB" font-size="14" class="zh">A5 实体手册，把入学前信息差一次补齐。</text>
+  <rect x="26" y="162" width="286" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="38" y="180" fill="#E2E7F0" font-size="11.5" letter-spacing="0.5" class="zh">学校专业 → 深度定制 → A5 实体手册</text>
+  <g transform="translate(465,108)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="-46" y="-50" width="92" height="100" rx="4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.4"/>
+              <line x1="-28" y1="-50" x2="-28" y2="50" stroke="#E63B2E" stroke-width="2"/>
+              <rect x="-14" y="-32" width="44" height="22" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1"/>
+              <line x1="-14" y1="6" x2="30" y2="6" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+              <line x1="-14" y1="18" x2="22" y2="18" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.2"/>
+              <line x1="-14" y1="30" x2="28" y2="30" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.2"/>
+            </g>
+</svg>
