@@ -2,10 +2,20 @@
   <style>
     .zh { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace; }
+    .bar { fill: #C93024; }
+    .num { fill: #C93024; }
+    .label { fill: #57606A; }
+    .rule { stroke: #57606A; stroke-opacity: 0.24; }
+    @media (prefers-color-scheme: dark) {
+      .bar { fill: #E63B2E; }
+      .num { fill: #FF6B5E; }
+      .label { fill: #9BA3B4; }
+      .rule { stroke: #9BA3B4; stroke-opacity: 0.28; }
+    }
   </style>
-  <rect x="0" y="13" width="10" height="20" fill="#E63B2E"/>
-  <text x="22" y="29" fill="#E63B2E" font-size="14" font-weight="700" letter-spacing="2" class="mono">02 //</text>
-  <text x="74" y="29" fill="#8C95A6" font-size="13" font-weight="600" letter-spacing="2.2" class="mono">OPEN BOOKS ARCHIVE</text>
-  <text x="1196" y="29" fill="#8C95A6" font-size="13" font-weight="500" text-anchor="end" letter-spacing="0.8" class="zh">开源书房 · 8 卷免费在线阅读</text>
-  <line x1="0" y1="44" x2="1200" y2="44" stroke="#8C95A6" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="0" y="13" width="10" height="20" class="bar"/>
+  <text x="22" y="29" font-size="14" font-weight="700" letter-spacing="2" class="mono num">02 //</text>
+  <text x="74" y="29" font-size="13" font-weight="600" letter-spacing="2.2" class="mono label">OPEN BOOKS ARCHIVE</text>
+  <text x="1196" y="29" font-size="13" font-weight="500" text-anchor="end" letter-spacing="0.8" class="zh label">开源书房 · 8 卷免费在线阅读</text>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke-width="1" class="rule"/>
 </svg>
