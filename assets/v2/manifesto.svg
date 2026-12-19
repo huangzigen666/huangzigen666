@@ -19,5 +19,5 @@
   <text x="42" y="96" fill="#AEB7C7" font-size="15.5" letter-spacing="0.4" class="zh">AI 是学习工具，它把学和做的距离缩得很短；但问题、材料、经验、标准、纠错，仍然由人给。</text>
   <line x1="42" y1="126" x2="1158" y2="126" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
   <text x="42" y="156" fill="#8B93A3" font-size="12" letter-spacing="1.6" class="mono">REX HUANG / 黄昊 · 43.82°N 87.61°E · URUMQI · HUANGHAO.INK</text>
-  <text x="1158" y="156" fill="#E63B2E" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1.8" class="mono">PRODUCER ERA // 2026</text>
+  <text x="1158" y="156" fill="#FF6B5E" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1.8" class="mono">PRODUCER ERA // 2026</text>
 </svg>
