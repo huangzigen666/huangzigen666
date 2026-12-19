@@ -29,6 +29,7 @@
       @keyframes sweep { 0% { transform: translateX(-420px); } 100% { transform: translateX(1320px); } }
       .beacon { animation: pulse 2.4s ease-in-out infinite; }
       .sheen { animation: sweep 7s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .beacon, .sheen { animation: none; } }
     </style>
   </defs>
 
@@ -71,7 +72,7 @@
 
   <line x1="784" y1="220" x2="1152" y2="220" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
   <text x="784" y="246" fill="#8B93A3" font-size="11" letter-spacing="1.8" class="mono">DOMAIN</text>
-  <text x="1152" y="246" fill="#E63B2E" font-size="12" font-weight="600" text-anchor="end" class="mono">huanghao.ink</text>
+  <text x="1152" y="246" fill="#FF6B5E" font-size="12" font-weight="600" text-anchor="end" class="mono">huanghao.ink</text>
 
   <!-- Bottom Ruler & Manifesto Strip -->
   <line x1="28" y1="282" x2="1172" y2="282" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
